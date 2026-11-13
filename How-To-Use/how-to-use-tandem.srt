@@ -1,0 +1,528 @@
+﻿1
+00:00:00,060 --> 00:00:05,110
+Welcome to Tandem, a shared workspace where your team can plan projects, track tasks,
+
+2
+00:00:05,110 --> 00:00:07,720
+and see each other's updates as they happen.
+
+3
+00:00:07,720 --> 00:00:12,000
+This guide walks you through every page and feature, one step at a time.
+
+4
+00:00:12,670 --> 00:00:14,370
+This is the sign in page.
+
+5
+00:00:14,370 --> 00:00:19,930
+If you already have an account, enter your email and password, then click Sign in.
+
+6
+00:00:20,250 --> 00:00:21,340
+New to Tandem?
+
+7
+00:00:21,340 --> 00:00:24,380
+Click Create an account, at the bottom.
+
+8
+00:00:24,700 --> 00:00:26,240
+Type your name.
+
+9
+00:00:26,560 --> 00:00:28,790
+Then your email address.
+
+10
+00:00:29,110 --> 00:00:32,270
+Choose a password with at least eight characters.
+
+11
+00:00:32,590 --> 00:00:34,800
+Then click Create account.
+
+12
+00:00:35,470 --> 00:00:38,900
+You're signed in, and this is your projects page.
+
+13
+00:00:38,900 --> 00:00:40,220
+It's empty for now.
+
+14
+00:00:40,220 --> 00:00:43,930
+Before creating a project, let's set up your profile.
+
+15
+00:00:44,250 --> 00:00:48,290
+Click your picture in the top right corner, then choose Profile.
+
+16
+00:00:48,620 --> 00:00:51,770
+Here you can change your name and email address.
+
+17
+00:00:52,090 --> 00:00:55,050
+Set your status to Available, Busy, or Away.
+
+18
+00:00:55,050 --> 00:00:58,820
+Your teammates see it as a coloured dot on your picture.
+
+19
+00:00:58,820 --> 00:01:00,030
+Let's choose Busy.
+
+20
+00:01:00,350 --> 00:01:02,580
+Pick a colour for your avatar.
+
+21
+00:01:02,900 --> 00:01:07,860
+If you would like a photo instead of your initials, paste a link to the image here.
+
+22
+00:01:07,860 --> 00:01:10,080
+Leave it blank to keep your initials.
+
+23
+00:01:10,400 --> 00:01:11,840
+Click Save changes.
+
+24
+00:01:11,840 --> 00:01:15,400
+A message confirms that your profile was saved.
+
+25
+00:01:16,070 --> 00:01:20,090
+Click the Tandem logo at any time to return to your projects.
+
+26
+00:01:20,410 --> 00:01:23,680
+To start a project, click New project.
+
+27
+00:01:24,010 --> 00:01:25,490
+Give it a name.
+
+28
+00:01:26,100 --> 00:01:29,960
+Add a short description, so your team knows what it is for.
+
+29
+00:01:30,280 --> 00:01:31,860
+Choose a colour.
+
+30
+00:01:32,190 --> 00:01:34,500
+Then click Create project.
+
+31
+00:01:34,820 --> 00:01:41,450
+Your new board opens with four columns ready to use: To Do, In Progress, Review, and Done.
+
+32
+00:01:41,770 --> 00:01:47,310
+To change the name, description, or colour later, click the three dots at the top right,
+
+33
+00:01:47,310 --> 00:01:48,820
+and choose Edit project.
+
+34
+00:01:49,140 --> 00:01:52,600
+Make your changes, then click Save changes.
+
+35
+00:01:52,920 --> 00:01:55,950
+The same menu lets the owner delete the project.
+
+36
+00:01:55,950 --> 00:02:01,240
+Tandem asks you to confirm first, because this permanently removes the board, cards,
+
+37
+00:02:01,240 --> 00:02:02,880
+and comments for everyone.
+
+38
+00:02:03,200 --> 00:02:07,920
+Click Delete project to confirm, and you return to your projects page.
+
+39
+00:02:08,590 --> 00:02:12,470
+To sign out, click your picture, then click Sign out.
+
+40
+00:02:12,790 --> 00:02:17,760
+Now let's sign in as Alice, whose account already has a busy team project.
+
+41
+00:02:18,080 --> 00:02:20,920
+Each project shows its description, its team,
+
+42
+00:02:20,920 --> 00:02:23,950
+and a progress bar with how many tasks are done.
+
+43
+00:02:24,270 --> 00:02:26,760
+Click a project to open its board.
+
+44
+00:02:27,440 --> 00:02:29,270
+This is the project board.
+
+45
+00:02:29,270 --> 00:02:33,230
+Each column is a stage of work, and each card is a task.
+
+46
+00:02:33,550 --> 00:02:38,820
+A card shows its priority, its title, its due date, how many comments it has,
+
+47
+00:02:38,820 --> 00:02:40,600
+and who is assigned to it.
+
+48
+00:02:40,920 --> 00:02:43,880
+A due date in red means the card is overdue.
+
+49
+00:02:44,200 --> 00:02:49,180
+At the top, you can see the team, and how many people are on this board right now.
+
+50
+00:02:49,850 --> 00:02:53,150
+You can shape the columns to match how your team works.
+
+51
+00:02:53,150 --> 00:02:56,750
+To add one, go to the end of the board and click Add column.
+
+52
+00:02:57,070 --> 00:02:59,220
+Type a name and press Enter.
+
+53
+00:02:59,540 --> 00:03:03,840
+To rename a column, click its three dots, and choose Rename.
+
+54
+00:03:04,170 --> 00:03:06,490
+The same menu has Mark as done column.
+
+55
+00:03:06,490 --> 00:03:10,780
+Any card moved into a done column is marked as complete automatically.
+
+56
+00:03:11,100 --> 00:03:15,070
+To change the order of your columns, drag one by its title.
+
+57
+00:03:15,390 --> 00:03:19,450
+To remove a column, click its three dots and choose Delete column.
+
+58
+00:03:19,450 --> 00:03:23,950
+If it still has cards, Tandem tells you how many will be deleted with it.
+
+59
+00:03:24,620 --> 00:03:28,680
+To create a task, click Add card at the bottom of any column.
+
+60
+00:03:29,000 --> 00:03:31,010
+Type a title and press Enter.
+
+61
+00:03:31,010 --> 00:03:35,040
+The box stays open, so you can add several cards in a row.
+
+62
+00:03:35,360 --> 00:03:37,710
+Press Escape when you've finished.
+
+63
+00:03:38,030 --> 00:03:41,750
+To move a card, drag it to another column and let go.
+
+64
+00:03:42,070 --> 00:03:46,510
+Drag a card into the Done column, and it's marked as completed, with a check mark
+
+65
+00:03:46,510 --> 00:03:48,110
+and a line through its title.
+
+66
+00:03:50,310 --> 00:03:53,040
+Click any card to open its details.
+
+67
+00:03:53,360 --> 00:03:55,390
+Click the title to change it.
+
+68
+00:03:55,390 --> 00:03:57,990
+Press Enter, and it saves on its own.
+
+69
+00:03:58,310 --> 00:04:00,590
+Add more detail in the description.
+
+70
+00:04:00,590 --> 00:04:03,530
+It saves as soon as you click somewhere else.
+
+71
+00:04:03,850 --> 00:04:06,500
+Priority can be Low, Medium, or High.
+
+72
+00:04:06,500 --> 00:04:09,930
+The coloured label on the card updates to match.
+
+73
+00:04:10,250 --> 00:04:12,580
+Pick a due date from the calendar.
+
+74
+00:04:12,900 --> 00:04:16,830
+The Status list is another way to move a card to a different column,
+
+75
+00:04:16,830 --> 00:04:18,450
+if you'd rather not drag it.
+
+76
+00:04:18,770 --> 00:04:20,840
+Click a teammate to assign them.
+
+77
+00:04:20,840 --> 00:04:23,170
+You can assign more than one person.
+
+78
+00:04:23,170 --> 00:04:25,370
+Click a name again to remove them.
+
+79
+00:04:25,690 --> 00:04:29,790
+Tick Completed to mark the card as finished, wherever it is.
+
+80
+00:04:29,790 --> 00:04:31,780
+Untick it to reopen the card.
+
+81
+00:04:32,450 --> 00:04:35,830
+Comments keep the conversation attached to the task.
+
+82
+00:04:35,830 --> 00:04:38,680
+Click the comment box and type your message.
+
+83
+00:04:39,010 --> 00:04:42,890
+To mention a teammate, type the at sign and the start of their name,
+
+84
+00:04:42,890 --> 00:04:44,660
+then choose them from the list.
+
+85
+00:04:44,980 --> 00:04:46,700
+Click Comment to post it.
+
+86
+00:04:46,700 --> 00:04:49,800
+The person you mentioned gets a notification.
+
+87
+00:04:50,120 --> 00:04:55,030
+To change your own comment, click Edit, make your change, and click Save.
+
+88
+00:04:55,030 --> 00:04:57,660
+The comment is then labelled as edited.
+
+89
+00:04:57,980 --> 00:05:01,440
+To remove a comment, click Delete and confirm.
+
+90
+00:05:01,760 --> 00:05:05,690
+Delete card, at the bottom right, removes the whole task.
+
+91
+00:05:05,690 --> 00:05:08,180
+Tandem asks you to confirm here too.
+
+92
+00:05:08,180 --> 00:05:10,660
+We'll click Cancel to keep this one.
+
+93
+00:05:10,990 --> 00:05:15,360
+When you have finished, click the X in the corner, or press Escape.
+
+94
+00:05:16,030 --> 00:05:18,170
+Project owners manage the team.
+
+95
+00:05:18,170 --> 00:05:20,730
+Click Invite at the top of the board.
+
+96
+00:05:21,050 --> 00:05:26,000
+If the person already has a Tandem account, enter their email and click Invite.
+
+97
+00:05:26,000 --> 00:05:27,570
+They're added right away.
+
+98
+00:05:27,890 --> 00:05:31,860
+If they don't have an account yet, Tandem saves an invitation.
+
+99
+00:05:31,860 --> 00:05:34,680
+No email is sent, so let them know yourself.
+
+100
+00:05:34,680 --> 00:05:38,720
+They'll join automatically when they sign up with that address.
+
+101
+00:05:39,040 --> 00:05:42,610
+To cancel an invitation, click the X beside it.
+
+102
+00:05:42,930 --> 00:05:48,200
+To remove someone from the project, click the X beside their name, and confirm.
+
+103
+00:05:48,200 --> 00:05:50,260
+They lose access straight away.
+
+104
+00:05:50,930 --> 00:05:54,160
+Click Activity to see the history of the project.
+
+105
+00:05:54,480 --> 00:05:57,010
+Each entry shows who did what, and when.
+
+106
+00:05:57,010 --> 00:06:00,860
+Click one that mentions a card to jump straight to that card.
+
+107
+00:06:01,180 --> 00:06:03,460
+Click the X to close the panel.
+
+108
+00:06:04,130 --> 00:06:06,220
+Now let's see teamwork in action.
+
+109
+00:06:06,220 --> 00:06:09,830
+Alice's screen is on the left, and Ben's is on the right.
+
+110
+00:06:09,830 --> 00:06:14,320
+When Ben opens the board, Alice sees the number of people online go up.
+
+111
+00:06:14,640 --> 00:06:18,830
+When Alice drags a card, it moves on Ben's screen right away.
+
+112
+00:06:18,830 --> 00:06:21,090
+Nobody needs to refresh the page.
+
+113
+00:06:21,410 --> 00:06:25,430
+When Alice assigns Ben to a card, a message pops up on the screen,
+
+114
+00:06:25,430 --> 00:06:27,800
+and the red number on the bell goes up.
+
+115
+00:06:28,270 --> 00:06:31,490
+Ben opens the card and replies, mentioning Alice.
+
+116
+00:06:31,490 --> 00:06:36,620
+The comment arrives straight away, as a pop-up message and a new notification.
+
+117
+00:06:37,060 --> 00:06:41,760
+If your connection ever drops, the word Reconnecting appears at the top of the page,
+
+118
+00:06:41,760 --> 00:06:44,960
+and your board catches up as soon as you are back online.
+
+119
+00:06:45,630 --> 00:06:49,370
+The bell shows how many notifications you have not read.
+
+120
+00:06:49,370 --> 00:06:50,770
+Click it to see them.
+
+121
+00:06:51,090 --> 00:06:56,680
+You get a notification when someone assigns you to a card, or mentions you in a comment.
+
+122
+00:06:56,680 --> 00:06:58,450
+Click one to open that card.
+
+123
+00:06:58,770 --> 00:07:02,820
+Open the bell again, and click Mark all read to clear the rest.
+
+124
+00:07:03,490 --> 00:07:05,750
+Now for a project Alice doesn't own.
+
+125
+00:07:05,750 --> 00:07:11,520
+Members see a Team button instead of Invite, so they can view the team, but can't change it.
+
+126
+00:07:11,850 --> 00:07:16,010
+To leave a project, click the three dots and choose Leave project.
+
+127
+00:07:16,010 --> 00:07:20,300
+You'll be asked to confirm, and you'll be unassigned from its cards.
+
+128
+00:07:20,300 --> 00:07:22,010
+We'll click Cancel to stay.
+
+129
+00:07:22,680 --> 00:07:26,640
+When you are finished, click your picture, and then Sign out.
+
+130
+00:07:26,950 --> 00:07:30,470
+That's everything you need to get started with Tandem.
+
+131
+00:07:30,470 --> 00:07:35,350
+Create a project, invite your team, and start moving work forward together.
+
+132
+00:07:35,350 --> 00:07:36,650
+Thanks for watching.
+
